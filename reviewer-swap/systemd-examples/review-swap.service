@@ -1,0 +1,12 @@
+[Unit]
+Description=Weekly second-model review (stop main model, review logs, restore)
+
+[Service]
+Type=oneshot
+# Edit the paths. REVIEW_LOGS is where your assistant writes its logs; REVIEW_OUT is where findings go.
+Environment=REVIEW_LOGS=%h/assistant-logs
+Environment=REVIEW_OUT=%h/review-findings
+# Do not START the reviewer after 01:15, so there is always time to load the main model back.
+Environment=WINDOW_END=01:15
+ExecStart=%h/vllm-mixed-3090/reviewer-swap/swap_review.sh run --yes
+RuntimeMaxSec=2h

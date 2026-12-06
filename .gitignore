@@ -1,0 +1,28 @@
+# secrets and local settings
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# logs and outputs
+logs/
+*.log
+findings/
+review-findings/
+
+# models and caches (never commit weights)
+models/
+*.safetensors
+*.gguf
+*.bin
+
+# python / editor / OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+*.swp
+.DS_Store

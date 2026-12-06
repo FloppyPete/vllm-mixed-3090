@@ -1,0 +1,9 @@
+[Unit]
+Description=Start the weekly review just after midnight Saturday night
+
+[Timer]
+OnCalendar=Sun *-*-* 00:00:00
+Persistent=false
+
+[Install]
+WantedBy=timers.target

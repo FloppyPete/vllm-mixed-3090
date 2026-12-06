@@ -1,0 +1,12 @@
+#!/bin/bash
+# Fake `docker` for tests: container state lives in files under $FAKE_DOCKER_DIR. Only stop/start/inspect exist.
+D="${FAKE_DOCKER_DIR:?}"
+case "$1" in
+  inspect) n="${@: -1}"; [[ -f "$D/c_$n" ]] && cat "$D/c_$n" || exit 1 ;;
+  stop) echo exited > "$D/c_$2"; rm -f "$D/served_$2" ;;
+  start)
+    [[ "$2" == "${FAKE_FAIL_START:-}" ]] && exit 1
+    echo running > "$D/c_$2"
+    ( sleep "${FAKE_LOAD_S:-1}"; [[ "$(cat "$D/c_$2")" == running ]] && cp "$D/model_$2" "$D/served_$2" ) >/dev/null 2>&1 & ;;
+  *) echo "fake docker: unsupported: $*" >&2; exit 99 ;;
+esac

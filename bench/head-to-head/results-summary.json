@@ -1,0 +1,215 @@
+{
+ "qwen": {
+  "served_model": "Qwen/Qwen3.8-27B",
+  "sampling": {
+   "temperature": 0.6,
+   "top_p": 1.0,
+   "seed": 1234,
+   "max_tokens": 8192
+  },
+  "results": [
+   {
+    "id": "a_tool",
+    "pass": true,
+    "ttft_s": 0.32,
+    "total_s": 1.32,
+    "prompt_tokens": 466,
+    "completion_tokens": 146,
+    "decode_tok_s": 145.65,
+    "grade_note": "calls=['set_light', 'get_weather']"
+   },
+   {
+    "id": "b_code",
+    "pass": true,
+    "ttft_s": 0.11,
+    "total_s": 2.17,
+    "prompt_tokens": 96,
+    "completion_tokens": 243,
+    "decode_tok_s": 117.36,
+    "grade_note": "OK"
+   },
+   {
+    "id": "c_math",
+    "pass": true,
+    "ttft_s": 0.12,
+    "total_s": 4.8,
+    "prompt_tokens": 140,
+    "completion_tokens": 611,
+    "decode_tok_s": 130.33,
+    "grade_note": "expected 2 h 36 min (2.6 h) (regraded: LaTeX-aware)"
+   },
+   {
+    "id": "d_summary",
+    "pass": true,
+    "ttft_s": 0.73,
+    "total_s": 4.38,
+    "prompt_tokens": 2770,
+    "completion_tokens": 417,
+    "decode_tok_s": 114.02,
+    "grade_note": "root_cause=True downtime=True bullets=3 (need 3)"
+   },
+   {
+    "id": "e_format",
+    "pass": true,
+    "ttft_s": 0.13,
+    "total_s": 1.9,
+    "prompt_tokens": 122,
+    "completion_tokens": 221,
+    "decode_tok_s": 123.88,
+    "grade_note": "lines=['ALPHA', '10', 'blue, green, red', 'DONE']"
+   },
+   {
+    "id": "f_long",
+    "pass": true,
+    "ttft_s": 0.12,
+    "total_s": 48.33,
+    "prompt_tokens": 81,
+    "completion_tokens": 6002,
+    "decode_tok_s": 124.48,
+    "grade_note": "604 words (target ~600, accept 450-800)"
+   }
+  ]
+ },
+ "inkling_warm_run2": {
+  "served_model": "thinkingmachines/Inkling-2-Mini",
+  "sampling": {
+   "temperature": 0.6,
+   "top_p": 1.0,
+   "seed": 1234,
+   "max_tokens": 8192
+  },
+  "results": [
+   {
+    "id": "a_tool",
+    "pass": true,
+    "ttft_s": 0.07,
+    "total_s": 0.5,
+    "prompt_tokens": 308,
+    "completion_tokens": 132,
+    "decode_tok_s": 310.48,
+    "grade_note": "calls=['set_light', 'get_weather']"
+   },
+   {
+    "id": "b_code",
+    "pass": true,
+    "ttft_s": 0.05,
+    "total_s": 1.39,
+    "prompt_tokens": 65,
+    "completion_tokens": 261,
+    "decode_tok_s": 194.61,
+    "grade_note": "OK"
+   },
+   {
+    "id": "c_math",
+    "pass": true,
+    "ttft_s": 0.06,
+    "total_s": 2.66,
+    "prompt_tokens": 103,
+    "completion_tokens": 509,
+    "decode_tok_s": 194.72,
+    "grade_note": "expected 2 h 36 min (2.6 h) (regraded: LaTeX-aware)"
+   },
+   {
+    "id": "d_summary",
+    "pass": true,
+    "ttft_s": 5.91,
+    "total_s": 7.77,
+    "prompt_tokens": 2839,
+    "completion_tokens": 353,
+    "decode_tok_s": 189.79,
+    "grade_note": "root_cause=True downtime=True bullets=3 (need 3)"
+   },
+   {
+    "id": "e_format",
+    "pass": true,
+    "ttft_s": 0.06,
+    "total_s": 0.82,
+    "prompt_tokens": 91,
+    "completion_tokens": 187,
+    "decode_tok_s": 246.51,
+    "grade_note": "lines=['ALPHA', '10', 'blue, green, red', 'DONE']"
+   },
+   {
+    "id": "f_long",
+    "pass": true,
+    "ttft_s": 0.07,
+    "total_s": 10.31,
+    "prompt_tokens": 44,
+    "completion_tokens": 1021,
+    "decode_tok_s": 99.55,
+    "grade_note": "635 words (target ~600, accept 450-800)"
+   }
+  ]
+ },
+ "inkling_cold_run1": {
+  "served_model": "thinkingmachines/Inkling-2-Mini",
+  "sampling": {
+   "temperature": 0.6,
+   "top_p": 1.0,
+   "seed": 1234,
+   "max_tokens": 8192
+  },
+  "results": [
+   {
+    "id": "a_tool",
+    "pass": true,
+    "ttft_s": 2.67,
+    "total_s": 3.1,
+    "prompt_tokens": 308,
+    "completion_tokens": 132,
+    "decode_tok_s": 308.72,
+    "grade_note": "calls=['set_light', 'get_weather']"
+   },
+   {
+    "id": "b_code",
+    "pass": true,
+    "ttft_s": 2.65,
+    "total_s": 3.77,
+    "prompt_tokens": 65,
+    "completion_tokens": 226,
+    "decode_tok_s": 200.35,
+    "grade_note": "OK"
+   },
+   {
+    "id": "c_math",
+    "pass": true,
+    "ttft_s": 0.07,
+    "total_s": 1.51,
+    "prompt_tokens": 103,
+    "completion_tokens": 357,
+    "decode_tok_s": 247.72,
+    "grade_note": "expected 2 h 36 min (2.6 h) (regraded: LaTeX-aware)"
+   },
+   {
+    "id": "d_summary",
+    "pass": true,
+    "ttft_s": 3.01,
+    "total_s": 5.25,
+    "prompt_tokens": 2832,
+    "completion_tokens": 402,
+    "decode_tok_s": 179.66,
+    "grade_note": "root_cause=True downtime=True bullets=3 (need 3)"
+   },
+   {
+    "id": "e_format",
+    "pass": true,
+    "ttft_s": 0.08,
+    "total_s": 0.85,
+    "prompt_tokens": 91,
+    "completion_tokens": 187,
+    "decode_tok_s": 242.04,
+    "grade_note": "lines=['ALPHA', '10', 'blue, green, red', 'DONE']"
+   },
+   {
+    "id": "f_long",
+    "pass": true,
+    "ttft_s": 0.07,
+    "total_s": 10.46,
+    "prompt_tokens": 44,
+    "completion_tokens": 1021,
+    "decode_tok_s": 98.14,
+    "grade_note": "635 words (target ~600, accept 450-800)"
+   }
+  ]
+ }
+}

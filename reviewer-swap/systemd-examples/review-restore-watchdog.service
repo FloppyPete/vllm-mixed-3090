@@ -1,0 +1,7 @@
+[Unit]
+Description=Hard restore: bring the main model back if it is not healthy (no-op otherwise)
+
+[Service]
+Type=oneshot
+ExecStart=%h/vllm-mixed-3090/reviewer-swap/swap_review.sh watchdog
+TimeoutStartSec=45min

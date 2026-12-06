@@ -1,0 +1,10 @@
+[Unit]
+Description=Hard-restore watchdog, 01:45 Sunday (independent of the swap script)
+
+[Timer]
+OnCalendar=Sun *-*-* 01:45:00
+Persistent=false
+AccuracySec=1s
+
+[Install]
+WantedBy=timers.target
